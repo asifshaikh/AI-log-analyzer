@@ -79,12 +79,12 @@ def main() -> None:
                 service = random.choice(["auth-api", "payment-api", "checkout-service"])
 
             line = (
-                f"{timestamp} {level}"
-                f"service={service}"
-                f"user={user}"
-                f"ip={ip}"
-                f"token={token}"
-                f"request_id=req-{random.randint(100000, 999999)}"
+                f"{timestamp} {level} "
+                f"service={service} "
+                f"user={user} "
+                f"ip={ip} "
+                f"token={token} "
+                f"request_id=req-{random.randint(100000, 999999)} "
                 f"message={message}\n"
             )
 
